@@ -40,27 +40,10 @@
 
 👉 [View Project](https://github.com/Asmitha25-as/Adversarial-AI-Firewall-AWS-Hosting)
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Asmitha25-as&show_icons=true&theme=radical" />
-</p>
-
----
-
-## 🔥 Streak Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Asmitha25-as&theme=radical" />
-</p>
-
----
 
 ## 🌐 Connect With Me
-- 💼 LinkedIn: (add your link)
-- 📧 Email: (your email)
+- 💼 LinkedIn: https://www.linkedin.com/in/asmitha-thangaraj-189a2135a/
+- 📧 Email: asmithangarj25@gmail.com
 
 ---
 
